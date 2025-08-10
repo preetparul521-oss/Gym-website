@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BoostUp Gym</title>
+
+  <!-- Fonts & icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS (we'll use this later for animations) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" /> 
+
+<!-- Lightbox CSS -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
+
+<!-- Lightbox JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script> 
+
+  <!-- Your stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">BoostUp <span>Gym</span></a>
+
+      <!-- hamburger for mobile -->
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#plans">Plans</a></li>
+        <li><a href="assets/gallery1.jpg" data-lightbox="gym-gallery" data-title="Gym Equipment">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+<header id="hero" class="hero">
+  <!-- ===== SLIDESHOW: paste this FIRST inside .hero ===== -->
+  <div class="bg-slideshow" aria-hidden="true">
+    <div class="slide slide-a"></div>
+    <div class="slide slide-b"></div>
+  </div>
+
+  <!-- overlay + content above slides -->
+  <div class="overlay"></div>
+
+  <div class="hero-content" data-aos="fade-up">
+    <h1>BoostUp Your Fitness</h1>
+    <p>Modern equipment • Expert trainers • Personalized plans</p>
+    <div class="hero-cta">
+      <a class="btn" href="#plans">Join Now</a>
+      <a class="btn btn-ghost" href="#about">Learn More</a>
+    </div>
+  </div>
+</header>
+
+  <!-- Example About section (start of page content) -->
+  <section id="about" class="section about" data-aos="fade-right">
+    <div class="container">
+      <h2>About BoostUp Gym</h2>
+      <p>BoostUp Gym is your neighbourhood fitness hub — strength training, cardio, nutrition coaching, and friendly trainers to push you forward.</p>
+    </div>
+  </section>
+<!-- Services Section -->
+<section id="services" class="section services">
+  <div class="container">
+    <h2 data-aos="fade-up">Our Services</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+      Everything you need to reach your fitness goals
+    </p>
+
+    <div class="services-grid">
+      <div class="service-card" data-aos="fade-up" data-aos-delay="150">
+        <i class="fas fa-dumbbell service-icon"></i>
+        <h3>Strength Training</h3>
+        <p>Build muscle and boost endurance with our world-class equipment.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="250">
+        <i class="fas fa-user-tie service-icon"></i>
+        <h3>Personal Coaching</h3>
+        <p>Work 1-on-1 with certified trainers for tailored fitness plans.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="350">
+        <i class="fas fa-apple-alt service-icon"></i>
+        <h3>Nutrition Plans</h3>
+        <p>Fuel your workouts with diet plans designed for your goals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="section gallery">
+  <div class="container">
+    <h2 data-aos="fade-up">Our Gym in Action</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+      See what makes BoostUp Gym the best in town
+    </p>
+
+    <div class="gallery-grid">
+      <!-- Replace src/href with your local asset paths (assets/gallery1.jpg etc) -->
+      <a href="assets/gallery1.jpg" data-lightbox="gym-gallery" data-title="Strength area — free weights" class="gallery-item" data-aos="zoom-in" data-aos-delay="150">
+        <img src="assets/gallery1.jpg" alt="Rows of free weights" loading="lazy">
+      </a>
+
+      <a href="assets/gallery2.jpg" data-lightbox="gym-gallery" data-title="Cardio zone — treadmills & bikes" class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+        <img src="assets/gallery2.jpg" alt="Cardio machines" loading="lazy">
+      </a>
+
+      <a href="assets/gallery3.jpg" data-lightbox="gym-gallery" data-title="Personal training session" class="gallery-item" data-aos="zoom-in" data-aos-delay="250">
+        <img src="assets/gallery3.jpg" alt="Trainer assisting a client" loading="lazy">
+      </a>
+
+      <a href="assets/gallery4.jpg" data-lightbox="gym-gallery" data-title="Functional training area" class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+        <img src="assets/gallery4.jpg" alt="Functional training area" loading="lazy">
+      </a>
+
+      <a href="assets/gallery5.jpg" data-lightbox="gym-gallery" data-title="Group workout class" class="gallery-item" data-aos="zoom-in" data-aos-delay="350">
+        <img src="assets/gallery5.jpg" alt="Group fitness class" loading="lazy">
+      </a>
+
+      <a href="assets/gallery6.jpg" data-lightbox="gym-gallery" data-title="Yoga / recovery zone" class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+        <img src="assets/gallery6.jpg" alt="Yoga and stretching area" loading="lazy">
+      </a>
+    </div>
+  </div>
+</section> 
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="section testimonials">
+  <div class="container">
+    <h2 data-aos="fade-up">What Our Members Say</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+      Real feedback from real people
+    </p>
+
+    <div class="testimonial-slider" data-aos="fade-up" data-aos-delay="150">
+      <div class="testimonial">
+        <p>"BoostUp Gym completely changed my life! The trainers are amazing and so motivating."</p>
+        <h4>- Rohan Singh</h4>
+      </div>
+      <div class="testimonial">
+        <p>"I’ve seen results within weeks. The nutrition plan and workouts are perfect."</p>
+        <h4>- Priya Sharma</h4>
+      </div>
+      <div class="testimonial">
+        <p>"Best gym in the city — modern equipment and a friendly atmosphere."</p>
+        <h4>- Amit Verma</h4>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Membership Plans -->
+<section id="plans" class="section plans">
+  <div class="container">
+    <h2 data-aos="fade-up">Membership Plans</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+      Choose a plan that fits your fitness goals
+    </p>
+
+    <div class="plans-grid">
+      <!-- Basic Plan -->
+      <div class="plan-card" data-aos="fade-up" data-aos-delay="150">
+        <h3>Basic</h3>
+        <p class="plan-price">₹999 <span>/ month</span></p>
+        <ul class="plan-features">
+          <li>Access to gym equipment</li>
+          <li>Locker room access</li>
+          <li>1 Fitness assessment</li>
+        </ul>
+        <a href="#contact" class="btn">Join Now</a>
+      </div>
+
+      <!-- Pro Plan -->
+      <div class="plan-card featured" data-aos="fade-up" data-aos-delay="250">
+        <h3>Pro</h3>
+        <p class="plan-price">₹1499 <span>/ month</span></p>
+        <ul class="plan-features">
+          <li>Everything in Basic</li>
+          <li>Personal trainer (4 sessions)</li>
+          <li>Customized workout plan</li>
+        </ul>
+        <a href="#contact" class="btn">Join Now</a>
+      </div>
+
+      <!-- Elite Plan -->
+      <div class="plan-card" data-aos="fade-up" data-aos-delay="350">
+        <h3>Elite</h3>
+        <p class="plan-price">₹2499 <span>/ month</span></p>
+        <ul class="plan-features">
+          <li>Everything in Pro</li>
+          <li>Unlimited trainer sessions</li>
+          <li>Nutrition & diet plan</li>
+        </ul>
+        <a href="#contact" class="btn">Join Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2 data-aos="fade-up">Get in Touch</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+      Have questions? Want to join? Drop us a message.
+    </p>
+
+    <div class="contact-wrapper">
+      <!-- Contact Form -->
+      <form 
+        class="contact-form" 
+        action="https://formspree.io/f/your-form-id" 
+        method="POST"
+        data-aos="fade-right"
+      >
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+
+      <!-- Google Map -->
+      <div class="map" data-aos="fade-left">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14243.471430392206!2d76.3807!3d30.6821!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fb5c85b75b6d3%3A0x9c12f9eb7a1fbe76!2sKurukshetra%2C%20Haryana!5e0!3m2!1sen!2sin!4v1691745012345"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer (simple) -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> BoostUp Gym — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+<!-- Vanta.js & Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta/dist/vanta.waves.min.js"></script>
+
+
+</body>
+</html>
